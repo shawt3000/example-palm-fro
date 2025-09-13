@@ -1,0 +1,6 @@
+Summary,Issue Type,Priority,Assignee,Description
+Design pill counter layout,Task,High,Alice,Create initial wireframes and specifications for the pill counter.
+Develop pill counter software,Task,Medium,Bob,Develop the backend and frontend for pill counting.
+Test pill counter accuracy,Task,Medium,Charlie,Ensure pill counter counts accurately through QA testing.
+Deploy pill counter to production,Task,High,Diana,Deploy the software to production environment.
+Collect feedback from initial users,Task,Low,Eve,Gather feedback from users to improve the product.
